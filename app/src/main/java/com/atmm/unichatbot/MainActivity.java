@@ -1,77 +1,50 @@
-package com.atmm.unichatbot;
-
-import android.os.Bundle;
-
-import com.google.android.material.snackbar.Snackbar;
+package com.atmm.unichatbot; // استبدل هذا باسم الحزمة الخاص بتطبيقك
 
 import androidx.appcompat.app.AppCompatActivity;
-
-import android.view.View;
-
-import androidx.navigation.NavController;
-import androidx.navigation.Navigation;
-import androidx.navigation.ui.AppBarConfiguration;
-import androidx.navigation.ui.NavigationUI;
-
-import com.atmm.unichatbot.databinding.ActivityMainBinding;
-
-import android.view.Menu;
-import android.view.MenuItem;
+import android.os.Bundle;
+// إذا كنت ستستخدم عناصر واجهة المستخدم، قد تحتاج إلى استيرادها
+// import android.widget.Button;
+// import android.widget.TextView;
 
 public class MainActivity extends AppCompatActivity {
-
-    private AppBarConfiguration appBarConfiguration;
-    private ActivityMainBinding binding;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        binding = ActivityMainBinding.inflate(getLayoutInflater());
-        setContentView(binding.getRoot());
+        // هنا تقوم بتعيين واجهة المستخدم (Layout) لهذه الـ Activity
+        // ملف الواجهة عادةً ما يكون موجودًا في res/layout/activity_main.xml
+        setContentView(R.layout.activity_main);
 
-        setSupportActionBar(binding.toolbar);
-
-        NavController navController = Navigation.findNavController(this, R.id.nav_host_fragment_content_main);
-        appBarConfiguration = new AppBarConfiguration.Builder(navController.getGraph()).build();
-        NavigationUI.setupActionBarWithNavController(this, navController, appBarConfiguration);
-
-        binding.fab.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                Snackbar.make(view, "Replace with your own action", Snackbar.LENGTH_LONG)
-                        .setAnchorView(R.id.fab)
-                        .setAction("Action", null).show();
-            }
-        });
+        // يمكنك تهيئة عناصر واجهة المستخدم وإضافة مستمعي الأحداث هنا
+        // مثال:
+        // TextView welcomeText = findViewById(R.id.welcome_text);
+        // Button myButton = findViewById(R.id.my_button);
+        //
+        // if (welcomeText != null) {
+        //     welcomeText.setText("مرحبًا من Java!");
+        // }
+        //
+        // if (myButton != null) {
+        //     myButton.setOnClickListener(v -> {
+        //         // التعامل مع نقرة الزر
+        //         if (welcomeText != null) {
+        //             welcomeText.setText("تم الضغط على الزر!");
+        //         }
+        //     });
+        // }
     }
 
-    @Override
-    public boolean onCreateOptionsMenu(Menu menu) {
-        // Inflate the menu; this adds items to the action bar if it is present.
-        getMenuInflater().inflate(R.menu.menu_main, menu);
-        return true;
-    }
+    // يمكنك تجاوز (override) دوال دورة الحياة الأخرى هنا إذا لزم الأمر
+    // @Override
+    // protected void onStart() {
+    //     super.onStart();
+    // }
 
-    @Override
-    public boolean onOptionsItemSelected(MenuItem item) {
-        // Handle action bar item clicks here. The action bar will
-        // automatically handle clicks on the Home/Up button, so long
-        // as you specify a parent activity in AndroidManifest.xml.
-        int id = item.getItemId();
+    // @Override
+    // protected void onResume() {
+    //     super.onResume();
+    // }
 
-        //noinspection SimplifiableIfStatement
-        if (id == R.id.action_settings) {
-            return true;
-        }
-
-        return super.onOptionsItemSelected(item);
-    }
-
-    @Override
-    public boolean onSupportNavigateUp() {
-        NavController navController = Navigation.findNavController(this, R.id.nav_host_fragment_content_main);
-        return NavigationUI.navigateUp(navController, appBarConfiguration)
-                || super.onSupportNavigateUp();
-    }
+    // ... وهكذا
 }

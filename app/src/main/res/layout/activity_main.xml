@@ -1,33 +1,147 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:fitsSystemWindows="true"
+    android:background="@color/background"
+    android:gravity="center"
+    android:orientation="vertical"
     tools:context=".MainActivity">
 
-    <com.google.android.material.appbar.AppBarLayout
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:fitsSystemWindows="true">
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
 
-        <com.google.android.material.appbar.MaterialToolbar
-            android:id="@+id/toolbar"
+        <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
-            android:layout_height="?attr/actionBarSize" />
+            android:layout_height="match_parent">
 
-    </com.google.android.material.appbar.AppBarLayout>
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="60dp"
+                android:padding="16dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/ic_train" />
 
-    <include layout="@layout/content_main" />
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="wrap_content"
+                android:layout_height="64dp"
+                android:layout_alignParentTop="true"
+                android:layout_marginStart="143dp"
+                android:layout_marginEnd="143dp"
+                android:gravity="center_horizontal|center_vertical"
+                android:lineSpacingExtra="16sp"
+                android:text="@string/app_name_HomeBage"
+                android:textAppearance="@style/StyleForMainText"
+                android:textColor="@color/text_primary"
+                app:layout_constraintBottom_toTopOf="@+id/textViewOfMain"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageView2" />
 
-    <com.google.android.material.floatingactionbutton.FloatingActionButton
-        android:id="@+id/fab"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="bottom|end"
-        android:layout_marginEnd="@dimen/fab_margin"
-        android:layout_marginBottom="16dp"
-        app:srcCompat="@android:drawable/ic_dialog_email" />
+            <TextView
+                android:id="@+id/textViewOfMain"
+                android:layout_width="wrap_content"
+                android:layout_height="64dp"
+                android:layout_alignParentLeft="false"
+                android:gravity="center_horizontal|center_vertical"
+                android:lineSpacingExtra="16sp"
+                android:text="Ubot"
+                android:textAppearance="@style/StyleForMainText"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="@+id/textView"
+                app:layout_constraintStart_toStartOf="@+id/textView"
+                app:layout_constraintTop_toBottomOf="@+id/textView" />
 
-</androidx.coordinatorlayout.widget.CoordinatorLayout>
+            <Button
+                android:id="@+id/my_button2"
+                style="@style/StyleForButten"
+                android:layout_width="364.64dp"
+                android:layout_height="61.36dp"
+                android:layout_marginTop="22dp"
+                android:text="@string/action_singUp"
+                app:layout_constraintEnd_toEndOf="@+id/my_button"
+                app:layout_constraintStart_toStartOf="@+id/my_button"
+                app:layout_constraintTop_toBottomOf="@+id/my_button" />
+
+            <Button
+                android:id="@+id/my_button"
+                style="@style/StyleForButten"
+                android:layout_width="364.64dp"
+                android:layout_height="61.36dp"
+                android:layout_marginTop="22dp"
+                android:text="@string/action_logIn"
+                android:textColorLink="#E40000"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="@+id/textViewOfMain"
+                app:layout_constraintStart_toStartOf="@+id/textViewOfMain"
+                app:layout_constraintTop_toBottomOf="@+id/textViewOfMain" />
+
+            <TextView
+                android:id="@+id/textView2"
+                style="@style/StyleForSecondText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="120dp"
+                android:layout_marginBottom="1dp"
+                android:text="@string/action_Cont"
+                android:textAlignment="center"
+                android:textColor="@color/text_secondary"
+                app:layout_constraintBottom_toTopOf="@+id/linearLayout"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/my_button2" />
+
+            <LinearLayout
+                android:id="@+id/linearLayout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:gravity="center_horizontal|center_vertical"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView2">
+
+
+                <Button
+                    android:id="@+id/button"
+                    android:layout_width="165dp"
+                    android:layout_height="57dp"
+                    style="@style/StyleForSecondText"
+                    android:backgroundTint="#40D44638"
+                    android:text="Google"
+                    android:textAlignment="center"
+                    android:textColor="#D44638"
+                    android:textStyle="bold"
+                    app:cornerRadius="1dp"
+                    app:icon="@drawable/ic_launcher_foreground"
+                    app:strokeColor="#BC3333" />
+
+                <Button
+                    android:id="@+id/button2"
+                    android:layout_width="165dp"
+                    android:layout_height="57dp"
+                    android:backgroundTint="#40000000"
+                    android:text="Apple"
+                    android:textColor="#FFFFFF"
+                    app:cornerRadius="1dp"
+                    style="@style/StyleForSecondText"/>
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

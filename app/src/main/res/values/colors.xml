@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!--هنا يتم الألوان لي بعض الخصائص وتكون بللا الوضع الفاتح والوضع الغامض-->
+    <color name="primary">#2B2C2F</color>
+    <color name="primary_dark">#1D1E21</color>
+    <color name="primary_light">#3E3F43</color>
+    <color name="secondary">#2B2C2F</color>
+    <color name="secondary_dark">#018786</color>
+    <color name="secondary_light">#B2DFDB</color>
+    <color name="background">#141518</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="ic_main">#000000</color>
+    <color name="text_secondary">#757575</color>
+    <color name="error">#B00020</color>
+
 </resources>
