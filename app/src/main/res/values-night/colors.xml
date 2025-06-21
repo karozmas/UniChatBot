@@ -4,13 +4,15 @@
 
     <color name="primary">#2B2C2F</color>
     <color name="primary_dark">#1D1E21</color>
-    <color name="primary_light">#3E3F43</color>
+    <color name="second_primary_dark">#3E3F43</color>
+    <color name="primary_light">#878A92</color>
     <color name="secondary">#2B2C2F</color>
     <color name="secondary_dark">#018786</color>
     <color name="secondary_light">#B2DFDB</color>
     <color name="background">#141518</color>
     <color name="text_primary">#FFFFFF</color>
     <color name="ic_main">#FFFFFF</color>
+    <color name="ic_main_backgroud">#2B2C2F</color>
     <color name="text_secondary">#757575</color>
     <color name="error">#B00020</color>
 </resources>

@@ -44,7 +44,6 @@
                 android:lineSpacingExtra="16sp"
                 android:text="@string/app_name_HomeBage"
                 android:textAppearance="@style/StyleForMainText"
-                android:textColor="@color/text_primary"
                 app:layout_constraintBottom_toTopOf="@+id/textViewOfMain"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
@@ -59,29 +58,22 @@
                 android:lineSpacingExtra="16sp"
                 android:text="Ubot"
                 android:textAppearance="@style/StyleForMainText"
-                android:textColor="@color/text_primary"
                 android:textStyle="bold"
                 app:layout_constraintEnd_toEndOf="@+id/textView"
                 app:layout_constraintStart_toStartOf="@+id/textView"
                 app:layout_constraintTop_toBottomOf="@+id/textView" />
 
             <Button
-                android:id="@+id/my_button2"
-                style="@style/StyleForButten"
-                android:layout_width="364.64dp"
-                android:layout_height="61.36dp"
-                android:layout_marginTop="22dp"
+                android:id="@+id/main_singup__butten"
+                style="@style/StyleForSecondButten"
                 android:text="@string/action_singUp"
-                app:layout_constraintEnd_toEndOf="@+id/my_button"
-                app:layout_constraintStart_toStartOf="@+id/my_button"
-                app:layout_constraintTop_toBottomOf="@+id/my_button" />
+                app:layout_constraintEnd_toEndOf="@+id/main_log_butten"
+                app:layout_constraintStart_toStartOf="@+id/main_log_butten"
+                app:layout_constraintTop_toBottomOf="@+id/main_log_butten" />
 
             <Button
-                android:id="@+id/my_button"
+                android:id="@+id/main_log_butten"
                 style="@style/StyleForButten"
-                android:layout_width="364.64dp"
-                android:layout_height="61.36dp"
-                android:layout_marginTop="22dp"
                 android:text="@string/action_logIn"
                 android:textColorLink="#E40000"
                 android:textStyle="bold"
@@ -91,18 +83,17 @@
 
             <TextView
                 android:id="@+id/textView2"
-                style="@style/StyleForSecondText"
+                style="@style/StyleForSecondTextInLogStage"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="120dp"
                 android:layout_marginBottom="1dp"
                 android:text="@string/action_Cont"
                 android:textAlignment="center"
-                android:textColor="@color/text_secondary"
                 app:layout_constraintBottom_toTopOf="@+id/linearLayout"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/my_button2" />
+                app:layout_constraintTop_toBottomOf="@+id/main_singup__butten" />
 
             <LinearLayout
                 android:id="@+id/linearLayout"
@@ -119,7 +110,7 @@
                     android:id="@+id/button"
                     android:layout_width="165dp"
                     android:layout_height="57dp"
-                    style="@style/StyleForSecondText"
+                    style="@style/StyleForInputText"
                     android:backgroundTint="#40D44638"
                     android:text="Google"
                     android:textAlignment="center"
@@ -137,7 +128,7 @@
                     android:text="Apple"
                     android:textColor="#FFFFFF"
                     app:cornerRadius="1dp"
-                    style="@style/StyleForSecondText"/>
+                    style="@style/StyleForSecondTextInLogStage"/>
             </LinearLayout>
 
         </androidx.constraintlayout.widget.ConstraintLayout>

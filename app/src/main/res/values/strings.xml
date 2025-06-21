@@ -46,5 +46,23 @@
         libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
         vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
     </string>
+    <string name="LogIn_LogIn">Log in</string>
+    <string name="back_button_desc">back</string>
+    <string name="logIn_stage_email">Email</string>
+    <string name="logIn_stage_Pass">Password</string>
+    <string name="logIn_stage_forGetPass">Forget Password?</string>
+    <string name="logIn_stage_LogIn">Log in</string>
+    <string name="logIn_stage_NoAcc">Dont have Account?</string>
+    <string name="logIn_stage_CrAcc">Create Account</string>
+    <string name="Create_CreateAccount">Create Account</string>
+    <string name="create_stage_name">Name</string>
+    <string name="Create_stage_Acc">Have Account?</string>
+    <string name="Create_stage_lAcc">Log in</string>
+    <string name="Reset_main_text">Reset Password</string>
+    <string name="Reset_stage_sendEmeal">Next</string>
+    <string name="Reset_stage_Pass">New password</string>
+    <string name="Reset_stage_RePass">Retype password</string>
+    <string name="Reset_stage_Reset">Reset</string>
+
 
 </resources>

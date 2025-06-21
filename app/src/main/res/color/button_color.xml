@@ -6,6 +6,6 @@
         <item android:state_pressed="true" android:color="@color/primary_light" />
 
         <!-- اللون في الحالة العادية -->
-        <item android:color="@color/primary" />
+        <item android:color="@color/primary_dark" />
 
 </selector>

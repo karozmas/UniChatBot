@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <!--    هو عنصر يستخدم لعرض بطاقات (cards) تحتوي على محتوى مرئي مثل صور أو نصوص أو أزرار، وغالبًا لا يُستخدم وحده في تصميم حقول الإدخال.#-->
+    <com.google.android.material.card.MaterialCardView
+
+        style="@style/cardMaterialCardBack"
+        app:cardBackgroundColor="@color/ic_main_backgroud"
+        app:cardCornerRadius="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeColor="@color/ic_main_backgroud"
+        app:strokeWidth="2dp">
+
+        <ImageView
+            android:id="@+id/logS_back_button"
+            style="@style/cardMaterialCardBackImage"
+            app:tint="@color/ic_main" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        android:id="@+id/textView3"
+        style="@style/StyleForTextLogInAndCreateStage"
+        android:text="@string/LogIn_LogIn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.098"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints" />
+
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/email_input_layout"
+        style="@style/CustomTextInputLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/email_edit_text"
+            style="@style/StyleForInputText"
+            android:drawableStart="@drawable/ic_email"
+            android:hint="@string/logIn_stage_email"
+            android:inputType="textEmailAddress"
+            app:boxCornerRadiusBottomEnd="8dp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/Pass_input_layout"
+        style="@style/CustomTextInputLayout"
+        android:layout_marginTop="20dp"
+        app:layout_constraintEnd_toEndOf="@+id/email_input_layout"
+        app:layout_constraintStart_toStartOf="@+id/email_input_layout"
+        app:layout_constraintTop_toBottomOf="@+id/email_input_layout">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/pass_edit_text"
+            style="@style/StyleForInputText"
+            android:drawableStart="@drawable/ic_lock"
+            android:drawableEnd="@drawable/ic_eye_close"
+            android:hint="@string/logIn_stage_Pass"
+            android:inputType="text|textPassword" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:id="@+id/textView4"
+        style="@style/StyleForInputText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:layout_marginEnd="217dp"
+        android:layoutDirection="locale"
+        android:text="@string/logIn_stage_forGetPass"
+        app:layout_constraintEnd_toEndOf="@+id/Pass_input_layout"
+        app:layout_constraintHorizontal_bias="0.31"
+        app:layout_constraintStart_toStartOf="@+id/Pass_input_layout"
+        app:layout_constraintTop_toBottomOf="@+id/Pass_input_layout" />
+
+    <Button
+        android:id="@+id/button3"
+        style="@style/StyleForButten"
+        android:layout_marginTop="60dp"
+        android:text="@string/logIn_stage_LogIn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Pass_input_layout" />
+
+    <LinearLayout
+        style="@style/LinearLayoutHorizontalStyle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button3">
+
+        <TextView
+            android:id="@+id/textView11"
+            style="@style/StyleForSecondTextInLogStage"
+            android:layout_weight="1"
+            android:text="@string/logIn_stage_NoAcc" />
+
+        <TextView
+            android:id="@+id/textView12"
+            style="@style/StyleForSecondTextInLogStageLink"
+            android:layout_weight="1"
+            android:text="@string/logIn_stage_CrAcc" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,108 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/rounded_box_background"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    >
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Verify Email"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="We Have Sent Code To Your Email"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="example---mail.com"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp" />
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center">
+
+        <!-- 4 PIN inputs -->
+        <EditText
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_box"
+            android:gravity="center"
+            android:hint="h"
+            android:inputType="number"
+
+            android:maxLength="1"
+            android:textColor="@android:color/white" /> <!--  maxLength One digit -->
+        <EditText
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_box"
+            android:gravity="center"
+            android:hint="h"
+            android:inputType="number"
+            android:maxLength="1"
+
+            android:textColor="@android:color/white" />
+
+        <EditText
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_box"
+            android:gravity="center"
+            android:hint="h"
+            android:inputType="number"
+            android:maxLength="1"
+
+            android:textColor="@android:color/white" />
+
+        <EditText
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/rounded_box"
+            android:gravity="center"
+            android:hint="h"
+            android:inputType="number"
+            android:maxLength="1"
+
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+
+    <Button
+        style="@style/StyleForButten"
+        android:textSize="15sp"
+        android:text="Verify"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:textColor="@android:color/white"/>
+
+    <Button
+        style="@style/StyleForSecondButten"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Send Again"
+        android:textSize="15sp" />
+</LinearLayout>

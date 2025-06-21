@@ -1,25 +1,119 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- ملف يحتوي على الأنماط (styles) المستخدمة في التطبيق. الأنماط تساعد في توحيد مظهر العناصر المختلفة وتسهيل تعديلها. -->
+    <!-- ستايل النص الرئيسي -->
     <style name="StyleForMainText">
         <item name="android:textSize">40sp</item>
         <item name="android:fontFamily">@font/urbanist_medium</item>
         <item name="android:textColor">@color/text_primary</item>
     </style>
-    <style name="Button">
-        <item name="android:background">@color/primary</item>"
-
-
-
-
-    </style>
+    <!-- ستايل الأزرار -->
     <style name="StyleForButten">
-        <item name="android:textSize">16sp</item>
+        <item name="android:textSize">20sp</item>
         <item name="android:backgroundTint">@color/button_color</item>
+        <item name="android:layout_width">364.64dp</item> <!-- عرض الزر -->
+        <item name="android:layout_height">61.36dp</item>
+        <item name="android:layout_marginTop">22dp</item>
         <item name="android:textColor">@color/text_primary</item>
         <item name="android:fontFamily">@font/urbanist_medium</item>
     </style>
-    <style name="StyleForSecondText">.">
-    <item name="android:fontFamily">@font/urbanist_medium</item>
+    <style name="StyleForSecondButten">
+        <item name="android:textSize">20sp</item>
+        <item name="android:backgroundTint">@color/second_button_color</item>
+        <item name="android:layout_width">364.64dp</item> <!-- عرض الزر -->
+        <item name="android:layout_height">61.36dp</item>
+        <item name="android:layout_marginTop">22dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/urbanist_medium</item>
+    </style>
+    <!-- ستايل النص الثانوي أسفل زر التسجيل -->
+    <style name="StyleForInputText">
+        <item name="android:textSize">15.5sp</item>
+        <item name="android:layout_width">344dp</item>
+        <item name="android:layout_height">65.52dp</item>
+        <item name="android:layoutDirection">ltr</item> <!-- اتجاه النص من اليسار لليمين -->
+        <item name="android:gravity">center_horizontal|left|center_vertical</item> <!-- محاذاة النص -->
+        <item name="android:drawablePadding">20dp</item> <!-- المسافة بين النص والأيقونة (إذا وجدت) -->
+        <item name="android:fontFamily">@font/urbanist_medium</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <!-- ستايل نص شاشة تسجيل الدخول وإنشاء الحساب -->
+    <style name="StyleForTextLogInAndCreateStage">
+        <item name="android:textSize">38sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">@font/urbanist_medium</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:layout_marginStart">15dp</item>
+        <item name="android:layout_marginTop">130dp</item>
+        <item name="android:layout_marginEnd">127dp</item>
+        <item name="android:layoutDirection">locale</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <!-- ستايل حقول الإدخال المخصصة -->
+
+    <style name="CustomTextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">300dp</item>
+        <item name="boxBackgroundColor">@color/primary_dark</item>
+        <item name="boxCornerRadiusBottomEnd">12.8dp</item>
+        <item name="boxCornerRadiusBottomStart">12.8dp</item>
+        <item name="boxCornerRadiusTopEnd">12.8dp</item>
+        <item name="boxCornerRadiusTopStart">12.8dp</item>
+        <item name="boxStrokeWidth">0dp</item>
+    </style>
+    <!-- ستايل النص الثانوي في شاشة تسجيل الدخول -->
+    <style name="StyleForSecondTextInLogStage">
+        <item name="android:textSize">14.5sp</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">@font/urbanist_medium</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textDirection">ltr</item>
+    </style>
+    <!--
+     ستايل النص الثانوي في شاشة تسجيل الدخول (للروابط)
+    -->
+    <style name="StyleForSecondTextInLogStageLink">
+        <item name="android:textSize">14.5sp</item>
+        <item name="android:paddingStart">10dp</item> <!-- إضافة مسافة على اليسار -->
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">@font/urbanist_medium</item>
+        <item name="android:textColor">#3F51B5</item>
+        <item name="android:textDirection">ltr</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <!--
+     ستايل بطاقة زر الرجوع
+    -->
+    <style name="cardMaterialCardBack">
+        <item name="android:layout_width">56dp</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_marginTop">40dp</item>
+        <item name="android:layout_marginEnd">31dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:layoutDirection">rtl</item>
+        <item name="android:contentDescription">@string/back_button_desc</item>
+    </style>
+    <!--  ستايل خاص بصورة زر الرجوع  -->
+    <style name="cardMaterialCardBackImage">
+        <item name="android:layout_width">20dp</item>
+        <item name="android:layout_height">20dp</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:src">@drawable/ic_back</item>
+    </style>
+    <style name="LinearLayoutHorizontalStyle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">1dp</item>
+        <item name="android:layout_marginTop">160dp</item>
+        <item name="android:layout_marginEnd">1dp</item>
+        <item name="android:orientation">horizontal</item>
     </style>
 
 </resources>

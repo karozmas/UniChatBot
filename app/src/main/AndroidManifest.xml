@@ -22,6 +22,12 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".LogInStage" />
+        <activity android:name=".CreateStage" />
+        <activity android:name=".ResetMain" />
+        <activity android:name=".ResetPass" />
+        <activity android:name=".ActiveMenu"
+             />
     </application>
 
 </manifest>
