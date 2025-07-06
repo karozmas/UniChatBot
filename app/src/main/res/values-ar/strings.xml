@@ -66,5 +66,6 @@
     <string name="Reset_stage_Pass">  كلمه السر الجديده</string>
     <string name="Reset_stage_RePass">أعد كتابه كلمه السر</string>
     <string name="Reset_stage_Reset">أعاده التعيين</string>
+    <string name="create_stage_singUp">أنشاء حساب</string>
 
 </resources>
