@@ -7,7 +7,7 @@
     android:background="@color/background">
 
     <com.google.android.material.card.MaterialCardView
-        android:id="@+id/resetS_back_button"
+        android:id="@+id/cardBackStage_button"
         style="@style/cardMaterialCardBack"
         app:cardBackgroundColor="@color/ic_main_backgroud"
         app:cardCornerRadius="20dp"
@@ -33,15 +33,16 @@
         app:layout_constraintTop_toTopOf="parent" />
 
     <com.google.android.material.textfield.TextInputLayout
-        android:id="@+id/email_input_layout"
+        android:id="@+id/email_input_Log_layout"
         style="@style/CustomTextInputLayout"
         android:layout_marginTop="300dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
+        app:layout_constraintTop_toTopOf="parent"
+        app:hintEnabled="false">
 
         <com.google.android.material.textfield.TextInputEditText
-            android:id="@+id/email_edit_text"
+            android:id="@+id/userEmailInput_resetStage"
             style="@style/StyleForInputText"
             android:drawableStart="@drawable/ic_email"
             android:hint="@string/logIn_stage_email"
@@ -50,12 +51,12 @@
     </com.google.android.material.textfield.TextInputLayout>
 
     <Button
-        android:id="@+id/button3"
+        android:id="@+id/resetButten_resetStage"
         style="@style/StyleForButten"
         android:layout_marginTop="20dp"
         android:text="@string/Reset_stage_sendEmeal"
-        app:layout_constraintEnd_toEndOf="@+id/email_input_layout"
-        app:layout_constraintStart_toStartOf="@+id/email_input_layout"
-        app:layout_constraintTop_toBottomOf="@+id/email_input_layout" />
+        app:layout_constraintEnd_toEndOf="@+id/email_input_Log_layout"
+        app:layout_constraintStart_toStartOf="@+id/email_input_Log_layout"
+        app:layout_constraintTop_toBottomOf="@+id/email_input_Log_layout" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

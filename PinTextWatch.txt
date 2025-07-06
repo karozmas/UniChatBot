@@ -1,0 +1,248 @@
+أكيد! دعني أشرح لك كود PinTextWatcher خطوة بخطوة بطريقة مفصلة وواضحة 👇
+
+✅ الهدف من الكود:
+هو التحكم في التنقل التلقائي بين خانات إدخال الـ PIN (مثل: [1] [2] [3] [4])، بحيث:
+
+إذا كتب المستخدم رقمًا → ينتقل تلقائيًا للخانة التالية.
+
+إذا حذف الرقم → يبقى المؤشر في نفس الخانة (أو نضيف له خيار العودة للخلف لاحقًا).
+
+📦 الكود:
+java
+Copy
+Edit
+public class PinTextWatcher implements TextWatcher {
+    private EditText currentPin, nextPin;
+
+    public PinTextWatcher(EditText currentPin, EditText nextPin) {
+        this.currentPin = currentPin;
+        this.nextPin = nextPin;
+    }
+
+    @Override
+    public void beforeTextChanged(CharSequence s, int start, int count, int after) { }
+
+    @Override
+    public void onTextChanged(CharSequence s, int start, int before, int count) { }
+
+    @Override
+    public void afterTextChanged(Editable s) {
+        if (!s.toString().isEmpty()) {
+            if (nextPin != null) {
+                nextPin.requestFocus(); // انتقل إلى الخانة التالية تلقائيًا
+            }
+        } else {
+            if (currentPin != null) {
+                currentPin.requestFocus(); // ابقَ في نفس الخانة
+            }
+        }
+    }
+}
+🧠 الشرح خطوة بخطوة:
+🟢 الخطوة 1: تعريف الكلاس
+java
+Copy
+Edit
+public class PinTextWatcher implements TextWatcher
+PinTextWatcher هو كلاس مخصص للتحكم في حدث تغيير النص.
+
+TextWatcher هي واجهة موجودة في أندرويد تستمع لتغير النص داخل EditText.
+
+🟢 الخطوة 2: المتغيرات
+java
+Copy
+Edit
+private EditText currentPin, nextPin;
+currentPin: الخانة الحالية التي تكتب فيها.
+
+nextPin: الخانة التالية التي نريد الانتقال إليها تلقائيًا.
+
+🟢 الخطوة 3: البنية (constructor)
+java
+Copy
+Edit
+public PinTextWatcher(EditText currentPin, EditText nextPin)
+عند إنشاء الكائن، نمرر له الخانة الحالية والخانة التالية.
+
+مثلاً:
+
+java
+Copy
+Edit
+new PinTextWatcher(pin1, pin2);
+🟢 الخطوة 4: الدالة afterTextChanged
+java
+Copy
+Edit
+@Override
+public void afterTextChanged(Editable s) {
+    if (!s.toString().isEmpty()) {
+        if (nextPin != null) {
+            nextPin.requestFocus(); // انتقل للخانة التالية
+        }
+    } else {
+        if (currentPin != null) {
+            currentPin.requestFocus(); // ابق في نفس الخانة إذا تم الحذف
+        }
+    }
+}
+📌 ماذا يحدث هنا؟
+s.toString(): يمثل النص الذي كتبه المستخدم داخل الخانة.
+
+!s.toString().isEmpty():
+
+إذا الخانة غير فارغة (يعني المستخدم كتب رقمًا):
+
+يتم نقل المؤشر إلى nextPin.
+
+إذا كانت الخانة فارغة (يعني حذف الرقم):
+
+نعيد التركيز إلى currentPin (تبقى الخانة نفسها مفعّلة).
+
+🎯 مثال عملي للتطبيق:
+عند إنشاء الواجهة، تكتب التالي:
+java
+Copy
+Edit
+pin1.addTextChangedListener(new PinTextWatcher(pin1, pin2));
+pin2.addTextChangedListener(new PinTextWatcher(pin2, pin3));
+pin3.addTextChangedListener(new PinTextWatcher(pin3, pin4));
+pin4.addTextChangedListener(new PinTextWatcher(pin4, null)); // آخر خانة
+يعني:
+
+إذا كتب رقم في pin1 → انتقل إلى pin2.
+
+إذا كتب رقم في pin2 → انتقل إلى pin3.
+
+وإذا حذف الرقم في أي خانة → لا يتحرك المؤشر.
+
+📝 هل تريد إضافة:
+❓انتقال للخلف إذا حذف؟
+
+❓التحقق من أن كل الخانات ممتلئة قبل التحقق من الكود؟
+
+❓تجميع النصوص الأربع في String واحدة؟
+
+أقدر أشرحها وأكمل لك الكود مباشرة ✅
+
+
+
+
+
+
+
+
+You said:
+اشرح تدفق كود
+
+
+ChatGPT said:
+ممتاز جدًا! الآن دعنا نشرح تدفق الكود (Code Flow) خطوة بخطوة من لحظة فتح الشاشة إلى إدخال المستخدم رقمًا داخل أحد خانات الـ PIN.
+
+🎯 الهدف:
+الكود يعطي المستخدم واجهة فيها 4 خانات (EditText)، كل خانة لقبول رقم واحد فقط.
+المطلوب هو أن:
+
+يكتب المستخدم رقمًا في الخانة الأولى.
+
+ينتقل المؤشر تلقائيًا إلى الخانة التالية.
+
+وعند كل إدخال رقم، يتكرر هذا السلوك.
+
+🧠 تدفق التنفيذ خطوة بخطوة:
+✅ 1. عرض واجهة BottomSheet
+في كود Activity أو Fragment، يتم استدعاء:
+
+java
+Copy
+Edit
+new VerityEmailBottenSheet().show(getSupportFragmentManager(), "verify_email");
+📌 هذا يعرض واجهة BottomSheet.
+
+✅ 2. onCreateView() يتم تنفيذه
+داخل VerityEmailBottenSheet.java:
+
+java
+Copy
+Edit
+public View onCreateView(...) {
+    View view = inflater.inflate(R.layout.acctive_menu, container, false);
+
+    pin1 = view.findViewById(R.id.pin1);
+    pin2 = view.findViewById(R.id.pin2);
+    pin3 = view.findViewById(R.id.pin3);
+    pin4 = view.findViewById(R.id.pin4);
+
+    SetPins(); // 🔁 <-- هنا يبدأ التدفق نحو التبديل
+
+    return view;
+}
+📌 هذا يعرض الواجهة، ويربط المتغيرات pin1, pin2, إلخ، ثم يستدعي SetPins().
+
+✅ 3. دالة SetPins() تعمل
+java
+Copy
+Edit
+private void SetPins() {
+    pin1.addTextChangedListener(new PinTextWatcher(pin1, pin2));
+    pin2.addTextChangedListener(new PinTextWatcher(pin2, pin3));
+    pin3.addTextChangedListener(new PinTextWatcher(pin3, pin4));
+    pin4.addTextChangedListener(new PinTextWatcher(pin4, null)); // لا يوجد بعده شيء
+}
+📌 كل EditText الآن عنده مستمع (Listener) من نوع PinTextWatcher، جاهز ليرد عند التغيير.
+
+✅ 4. المستخدم يكتب رقمًا في pin1
+هنا:
+
+يتم استدعاء afterTextChanged() تلقائيًا من PinTextWatcher.
+
+✅ 5. داخل afterTextChanged() في PinTextWatcher:
+java
+Copy
+Edit
+if (!s.toString().isEmpty()) {
+    if (nextPin != null) {
+        nextPin.requestFocus();  // ✅ ينتقل المؤشر إلى الخانة التالية
+    }
+}
+📌 لأن المستخدم كتب رقمًا (يعني s غير فارغ)، يتم تنفيذ:
+
+java
+Copy
+Edit
+nextPin.requestFocus();
+فتنتقل الكتابة تلقائيًا إلى pin2.
+
+✅ 6. يتكرر نفس التدفق:
+المستخدم يكتب رقمًا في pin2 → ينتقل إلى pin3.
+
+ثم إلى pin4.
+
+✅ 7. الخانة الأخيرة pin4:
+java
+Copy
+Edit
+pin4.addTextChangedListener(new PinTextWatcher(pin4, null));
+هنا، لا يوجد خانة بعدها، فيتم فقط إدخال الرقم بدون انتقال.
+
+🔁 ملخص التدفق:
+المستخدم يفتح الشاشة → onCreateView() يعمل.
+
+الحقول يتم تهيئتها.
+
+يتم ربط TextWatcher بكل حقل.
+
+عند إدخال رقم في أي حقل:
+
+afterTextChanged() يُستدعى.
+
+يتم التحقق إذا فيه رقم → ينتقل إلى الحقل التالي.
+
+✅ هل تريد تدفق إضافي مثل:
+العودة للخلف إذا ضغط Backspace؟
+
+التحقق من صحة الأرقام عند امتلاء الخانات؟
+
+أو عرض Toast أو انتقال لواجهة أخرى بعد إدخال 4 أرقام؟
+
+أقدر أضيفه في نفس تدفق الكود لك بالتفصيل.

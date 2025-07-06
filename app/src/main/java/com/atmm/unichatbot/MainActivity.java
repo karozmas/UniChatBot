@@ -23,23 +23,8 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
         Button logButton     = findViewById(R.id.main_log_butten);
         Button createButton = findViewById(R.id.main_singup__butten);
-        logButton.setOnClickListener(new View.OnClickListener()  {
-
-            @Override
-            public void onClick(View v) {
-            Intent intent = new Intent(MainActivity.this, LogInStage.class);
-            startActivity(intent);
-
-            }
-
-        });
-        createButton.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                Intent intent = new Intent(MainActivity.this,CreateStage.class);
-                startActivity(intent);
-            }
-        });
+        logButton.setOnClickListener(v -> loginstage() );
+        createButton.setOnClickListener(v -> createstage() );
         // يمكنك تهيئة عناصر واجهة المستخدم وإضافة مستمعي الأحداث هنا
         // مثال:
         // TextView welcomeText = findViewById(R.id.welcome_text);
@@ -57,6 +42,16 @@ public class MainActivity extends AppCompatActivity {
         //         }
         //     });
         // }
+    }
+
+    private void createstage() {
+        Intent intent = new Intent(MainActivity.this,CreateStage.class);
+        startActivity(intent);
+    }
+
+    private void loginstage() {
+        Intent intent = new Intent(MainActivity.this,LogInStage.class);
+        startActivity(intent);
     }
 
     // يمكنك تجاوز (override) دوال دورة الحياة الأخرى هنا إذا لزم الأمر

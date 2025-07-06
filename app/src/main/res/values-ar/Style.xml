@@ -13,7 +13,7 @@
         <item name="android:layout_height">61.36dp</item>
         <item name="android:layout_marginTop">22dp</item>
         <item name="android:backgroundTint">@color/button_color</item>
-        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColor">@color/text_secondary</item>
         <item name="android:fontFamily">@font/tajawal_medium</item>
     </style>
     <style name="StyleForSecondButten">
@@ -22,7 +22,7 @@
         <item name="android:layout_width">364.64dp</item> <!-- عرض الزر -->
         <item name="android:layout_height">61.36dp</item>
         <item name="android:layout_marginTop">22dp</item>
-        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColor">@color/text_third</item>
         <item name="android:fontFamily">@font/urbanist_medium</item>
     </style>
 <style name="StyleForInputText">#font for second text below the sing up
@@ -33,7 +33,7 @@
     <item name="android:gravity">center_horizontal|left|center_vertical</item>
     <item name="android:drawablePadding">20dp</item>
     <item name="android:fontFamily">@font/urbanist_medium</item>
-    <item name="android:textColor">@color/text_secondary</item>
+    <item name="android:textColor">@color/text_third</item>
     <item name="android:textStyle">bold</item>
 </style>
     <style name="StyleForTextLogInAndCreateStage">#font for margen
@@ -52,7 +52,7 @@
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginTop">300dp</item>
-        <item name="boxBackgroundColor">@color/primary_dark</item>
+        <item name="android:background">@drawable/rounded_box_background</item>
         <item name="boxCornerRadiusBottomEnd">12.8dp</item>
         <item name="boxCornerRadiusBottomStart">12.8dp</item>
         <item name="boxCornerRadiusTopEnd">12.8dp</item>
@@ -66,7 +66,7 @@
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:fontFamily">@font/tajawal_black</item>
-        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textColor">@color/text_third</item>
         <item name="android:textDirection">ltr</item>
     </style>
 
@@ -79,6 +79,8 @@
         <item name="android:textColor">#3F51B5</item>
         <item name="android:textDirection">ltr</item>
         <item name="android:textStyle">bold</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
     </style>
     <style name="cardMaterialCardBack">
         <item name="android:layout_width">56dp</item>
@@ -105,5 +107,8 @@
         <item name="android:orientation">horizontal</item>
     </style>
 
-
+    <style name="CustomBottomSheetStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:windowEnterAnimation">@anim/slide_in_up</item>
+        <item name="android:windowExitAnimation">@anim/slide_out_down</item>
+    </style>
 </resources>

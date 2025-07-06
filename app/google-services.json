@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "984053622736",
+    "project_id": "myfirebaseapp-55855",
+    "storage_bucket": "myfirebaseapp-55855.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:984053622736:android:1e5d3511b2ddc1975bbbd5",
+        "android_client_info": {
+          "package_name": "com.atmm.unichatbot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAULpurwVBLwZan4Ep8kxOpgMusCJVs_k4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

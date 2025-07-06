@@ -63,6 +63,7 @@
     <string name="Reset_stage_Pass">New password</string>
     <string name="Reset_stage_RePass">Retype password</string>
     <string name="Reset_stage_Reset">Reset</string>
+    <string name="create_stage_singUp">Create Account</string>
 
 
 </resources>

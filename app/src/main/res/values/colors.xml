@@ -2,17 +2,37 @@
 <resources>
     <!--هنا يتم الألوان لي بعض الخصائص وتكون بللا الوضع الفاتح والوضع الغامض-->
     <color name="primary">#2B2C2F</color>
-    <color name="primary_dark">#1D1E21</color>
-    <color name="second_primary_dark">#3E3F43</color>
+    <color name="primary_dark">#141718</color>
+    <color name="second_primary_dark">#E3E3E3</color>
+    <color name="second_primary_input">#00E3E3E3</color>
     <color name="primary_light">#878A92</color>
     <color name="secondary">#2B2C2F</color>
     <color name="secondary_dark">#018786</color>
     <color name="secondary_light">#B2DFDB</color>
-    <color name="background">#141518</color>
+    <color name="background">#F7F8FA</color>
     <color name="text_primary">#000000</color>
     <color name="ic_main">#000000</color>
     <color name="ic_main_backgroud">#FFFFFF</color>
-    <color name="text_secondary">#757575</color>
+    <color name="text_secondary">#FFFFFF</color>
     <color name="error">#B00020</color>
+    <color name="text_third">#ACADB9</color>
+
+
+
+
+
 
 </resources>
+<!--<color name="primary">#FFFFFF</color>-->
+<!--<color name="primary_dark">#F6F3FA</color>-->
+<!--<color name="second_primary_input">#EEE1FF</color>-->
+<!--<color name="secondary">#8E24AA</color>-->
+<!--<color name="secondary_dark">#6A1B9A</color>-->
+<!--<color name="secondary_light">#E1BEE7</color>-->
+<!--<color name="background">#FAF7FF</color>-->
+<!--<color name="text_primary">#2E0039</color>-->
+<!--<color name="text_secondary">#6E5D7E</color>-->
+<!--<color name="text_third">#B39DDB</color>-->
+<!--<color name="ic_main">#6A1B9A</color>-->
+<!--<color name="ic_main_backgroud">#EDE7F6</color>-->
+<!--<color name="error">#D81B60</color>-->

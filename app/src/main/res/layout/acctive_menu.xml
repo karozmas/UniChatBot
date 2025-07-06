@@ -33,6 +33,7 @@
         android:textSize="14sp" />
 
     <LinearLayout
+        android:id="@+id/pin_code_layout"
         android:orientation="horizontal"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -40,56 +41,53 @@
         android:gravity="center">
 
         <!-- 4 PIN inputs -->
+        <!--  maxLength One digit -->
+
+
         <EditText
+            android:id="@+id/pin1"
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:layout_margin="4dp"
             android:background="@drawable/rounded_box"
             android:gravity="center"
-            android:hint="h"
-            android:inputType="number"
-
-            android:maxLength="1"
-            android:textColor="@android:color/white" /> <!--  maxLength One digit -->
-        <EditText
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            android:layout_margin="4dp"
-            android:background="@drawable/rounded_box"
-            android:gravity="center"
-            android:hint="h"
             android:inputType="number"
             android:maxLength="1"
-
             android:textColor="@android:color/white" />
-
         <EditText
+            android:id="@+id/pin2"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="4dp"
+        android:background="@drawable/rounded_box"
+        android:gravity="center"
+        android:inputType="number"
+        android:maxLength="1"
+        android:textColor="@android:color/white" />
+        <EditText
+            android:id="@+id/pin3"
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:layout_margin="4dp"
             android:background="@drawable/rounded_box"
             android:gravity="center"
-            android:hint="h"
             android:inputType="number"
             android:maxLength="1"
-
             android:textColor="@android:color/white" />
-
         <EditText
+            android:id="@+id/pin4"
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:layout_margin="4dp"
             android:background="@drawable/rounded_box"
             android:gravity="center"
-            android:hint="h"
             android:inputType="number"
             android:maxLength="1"
-
             android:textColor="@android:color/white" />
-
     </LinearLayout>
 
     <Button
+        android:id="@+id/verify_send_button"
         style="@style/StyleForButten"
         android:textSize="15sp"
         android:text="Verify"
